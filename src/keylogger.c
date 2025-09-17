@@ -1,6 +1,7 @@
 #include <windows.h>
 #include <wchar.h>
 #include "config.h"
+#include "utils.h"
 #include "keyboard.h"
 #include "logging.h"
 
@@ -13,7 +14,7 @@ LRESULT WINAPI KeyPressedHook(int nCode, WPARAM wParam, LPARAM lParam)
 	WCHAR wcTempBuffer[BUFFER_SIZE]		= { 0 };
 
 	// Debug
-	DebugMessage(L"KeyPressedHook");
+	(L"KeyPressedHook");
 
 	// nCode must be not negative
 	if (nCode >= 0)
